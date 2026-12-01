@@ -1,0 +1,111 @@
+[
+  {
+    "fqcn": "amazon.aws",
+    "namespace": "amazon",
+    "name": "aws",
+    "version": "12.1.0",
+    "description": "A variety of Ansible content to help automate the management of AWS services.",
+    "downloads": 97041259,
+    "tags": [
+      "amazon",
+      "aws",
+      "cloud"
+    ],
+    "license": null,
+    "requiresAnsible": ">=2.18.0",
+    "dependencies": [],
+    "modules": 141,
+    "roles": 0,
+    "plugins": 12,
+    "authors": [
+      "Ansible (https://github.com/ansible)"
+    ],
+    "signed": false,
+    "deprecated": false,
+    "lastRelease": "2026-11-04",
+    "created": "2023-05-08",
+    "updated": "2026-11-04",
+    "repository": "https://github.com/ansible-collections/amazon.aws",
+    "documentation": "https://ansible-collections.github.io/amazon.aws/branch/main/collections/amazon/aws/index.html",
+    "homepage": "https://github.com/ansible-collections/amazon.aws",
+    "issues": "https://github.com/ansible-collections/amazon.aws/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc",
+    "installCommand": "ansible-galaxy collection install amazon.aws",
+    "url": "https://galaxy.ansible.com/ui/repo/published/amazon/aws/",
+    "source": "search aws"
+  },
+  {
+    "fqcn": "community.aws",
+    "namespace": "community",
+    "name": "aws",
+    "version": "12.0.0",
+    "description": "A variety of Ansible content to help automate the management of AWS services.",
+    "downloads": 38266888,
+    "tags": [
+      "community",
+      "aws",
+      "cloud",
+      "amazon"
+    ],
+    "license": null,
+    "requiresAnsible": ">=2.18.0",
+    "dependencies": [
+      "amazon.aws"
+    ],
+    "modules": 136,
+    "roles": 0,
+    "plugins": 1,
+    "authors": [
+      "Ansible (https://github.com/ansible)"
+    ],
+    "signed": false,
+    "deprecated": false,
+    "lastRelease": "2026-10-13",
+    "created": "2023-05-08",
+    "updated": "2026-10-13",
+    "repository": "https://github.com/ansible-collections/community.aws",
+    "documentation": "https://ansible-collections.github.io/community.aws/branch/main/collections/community/aws/index.html",
+    "homepage": "https://github.com/ansible-collections/community.aws",
+    "issues": "https://github.com/ansible-collections/community.aws/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc",
+    "installCommand": "ansible-galaxy collection install community.aws",
+    "url": "https://galaxy.ansible.com/ui/repo/published/community/aws/",
+    "source": "search aws"
+  },
+  {
+    "fqcn": "community.hashi_vault",
+    "namespace": "community",
+    "name": "hashi_vault",
+    "version": "7.1.0",
+    "description": "Plugins related to HashiCorp Vault",
+    "downloads": 24698210,
+    "tags": [
+      "vault",
+      "hashicorp",
+      "secret",
+      "secrets",
+      "password",
+      "passwords"
+    ],
+    "license": "GPL-3.0-or-later, BSD-2-Clause",
+    "requiresAnsible": ">=2.17.0",
+    "dependencies": [],
+    "modules": 25,
+    "roles": 0,
+    "plugins": 11,
+    "authors": [
+      "Julie Davila",
+      "Brian Scholer"
+    ],
+    "signed": false,
+    "deprecated": false,
+    "lastRelease": "2025-10-25",
+    "created": "2023-05-08",
+    "updated": "2025-10-25",
+    "repository": "https://github.com/ansible-collections/community.hashi_vault",
+    "documentation": "https://docs.ansible.com/ansible/devel/collections/community/hashi_vault",
+    "homepage": "https://github.com/ansible-collections/community.hashi_vault",
+    "issues": "https://github.com/ansible-collections/community.hashi_vault/issues",
+    "installCommand": "ansible-galaxy collection install community.hashi_vault",
+    "url": "https://galaxy.ansible.com/ui/repo/published/community/hashi_vault/",
+    "source": "search aws"
+  }
+]
